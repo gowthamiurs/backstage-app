@@ -1,13 +1,24 @@
-apiVersion: backstage.io/v1alpha1
-kind: Component
-metadata:
-  name: backstage-app
-  description: An example of a Backstage application.
+
+#apiVersion: backstage.io/v1alpha1
+#kind: Component
+#metadata:
+ # name: backstage-app
+ # description: An example of a Backstage application.
   # Example for optional annotations
   # annotations:
   #   github.com/project-slug: backstage/backstage
   #   backstage.io/techdocs-ref: dir:.
+#spec:
+ # type: website
+ # owner: john@example.com
+  #lifecycle: experimental
+
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-app
+  description: Internal Developer Portal built using Backstage for demo.
 spec:
-  type: website
-  owner: john@example.com
-  lifecycle: experimental
+  type: service
+  owner: gowthamiurs
+  lifecycle: production
